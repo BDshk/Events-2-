@@ -1,0 +1,16 @@
+E:\Диана учёба\Программная инженерия\Events2!\Ultimate events\bin\Debug\net10.0\Ultimate events.exe
+E:\Диана учёба\Программная инженерия\Events2!\Ultimate events\bin\Debug\net10.0\Ultimate events.deps.json
+E:\Диана учёба\Программная инженерия\Events2!\Ultimate events\bin\Debug\net10.0\Ultimate events.runtimeconfig.json
+E:\Диана учёба\Программная инженерия\Events2!\Ultimate events\bin\Debug\net10.0\Ultimate events.runtimeconfig.dev.json
+E:\Диана учёба\Программная инженерия\Events2!\Ultimate events\bin\Debug\net10.0\Ultimate events.dll
+E:\Диана учёба\Программная инженерия\Events2!\Ultimate events\bin\Debug\net10.0\Ultimate events.pdb
+E:\Диана учёба\Программная инженерия\Events2!\Ultimate events\obj\Debug\net10.0\Ultimate events.GeneratedMSBuildEditorConfig.editorconfig
+E:\Диана учёба\Программная инженерия\Events2!\Ultimate events\obj\Debug\net10.0\Ultimate events.AssemblyInfoInputs.cache
+E:\Диана учёба\Программная инженерия\Events2!\Ultimate events\obj\Debug\net10.0\Ultimate events.AssemblyInfo.cs
+E:\Диана учёба\Программная инженерия\Events2!\Ultimate events\obj\Debug\net10.0\Ultimate events.csproj.CoreCompileInputs.cache
+E:\Диана учёба\Программная инженерия\Events2!\Ultimate events\obj\Debug\net10.0\Ultimate events.dll
+E:\Диана учёба\Программная инженерия\Events2!\Ultimate events\obj\Debug\net10.0\refint\Ultimate events.dll
+E:\Диана учёба\Программная инженерия\Events2!\Ultimate events\obj\Debug\net10.0\Ultimate events.pdb
+E:\Диана учёба\Программная инженерия\Events2!\Ultimate events\obj\Debug\net10.0\Ultimate events.genruntimeconfig.cache
+E:\Диана учёба\Программная инженерия\Events2!\Ultimate events\obj\Debug\net10.0\ref\Ultimate events.dll
+E:\Диана учёба\Программная инженерия\Events2!\Ultimate events\obj\Debug\net10.0\Ultimate.C8F71409.Up2Date
