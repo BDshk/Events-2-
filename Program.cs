@@ -131,15 +131,30 @@ class Chain
             PowerOff1();
         }
     }
+
     public void WhenLamp3BurnedOut()
     {
         lamp3.lightState = false;
+
         if (key1.keyState && (key2.keyState && lamp5.lightState || key3.keyState && lamp4.lightState) && (lamp1.lightState || lamp2.lightState))
         {
-            Console.WriteLine("Ток во 1 контуре исчез");
+            Console.WriteLine("Ток в 1 контуре исчез");
             PowerOff1();
         }
+
+        if (key1.keyState && key2.keyState && lamp5.lightState && (lamp1.lightState || lamp2.lightState))
+        {
+            Console.WriteLine("Ток во 2 контуре исчез");
+            PowerOff2();
+        }
+
+        if (key1.keyState && key3.keyState && lamp4.lightState && (lamp1.lightState || lamp2.lightState))
+        {
+            Console.WriteLine("Ток в 3 контуре исчез");
+            PowerOff3();
+        }
     }
+
     public void WhenLamp4BurnedOut()
     {
         lamp4.lightState = false;

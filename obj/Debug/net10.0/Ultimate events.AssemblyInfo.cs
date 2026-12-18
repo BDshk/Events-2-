@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Ultimate events")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0119b6c904eace77cf2c1ff2cfc65f23d53d1546")]
 [assembly: System.Reflection.AssemblyProductAttribute("Ultimate events")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Ultimate events")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
